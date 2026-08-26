@@ -3,6 +3,8 @@
 use std::env;
 use std::fmt;
 
+pub mod wrap;
+
 pub const MIN_WIDTH: u16 = 20;
 pub const MAX_WIDTH: u16 = 500;
 pub const DEFAULT_FALLBACK: u16 = 80;
